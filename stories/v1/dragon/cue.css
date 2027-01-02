@@ -1,0 +1,6 @@
+
+.cue{position:absolute;z-index:40;width:0;height:0;pointer-events:none;animation:cuein .3s ease-out both;transition:opacity .2s}.cue.gone{opacity:0;animation:none}@keyframes cuein{from{opacity:0}}
+.cue svg{position:absolute;left:-150px;top:-60px;width:300px;height:220px;max-width:none;overflow:visible;display:block}
+.cue path{fill:none;stroke:#1C1B21;stroke-width:5.4;stroke-linecap:round;stroke-linejoin:round}.cue .h{fill:#fff}.cue .k{stroke-width:4.8}.cue .r{stroke-width:5.2}
+.cue.dark .r{stroke:#fff}
+@media(prefers-reduced-motion:reduce){.cue{animation:none}}
